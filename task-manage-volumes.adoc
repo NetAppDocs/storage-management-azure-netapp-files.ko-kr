@@ -18,6 +18,7 @@ summary: 시스템을 설정한 후에는 Azure NetApp Files 계정, 용량 풀,
 
 
 
+[[edit-a-volumes-size-and-tags]]
 == 볼륨 크기 및 태그 편집
 
 볼륨을 만든 후에는 언제든지 볼륨의 크기와 태그를 수정할 수 있습니다.
@@ -31,6 +32,7 @@ summary: 시스템을 설정한 후에는 Azure NetApp Files 계정, 용량 풀,
 
 
 
+[[change-the-volumes-service-level]]
 == 볼륨의 서비스 수준 변경
 
 볼륨을 생성한 후에는 대상 용량 풀이 이미 존재하는 한 언제든지 서비스 수준을 변경할 수 있습니다.
@@ -47,6 +49,7 @@ summary: 시스템을 설정한 후에는 Azure NetApp Files 계정, 용량 풀,
 
 
 
+[[manage-snapshot-copies]]
 == 스냅샷 사본 관리
 
 스냅샷 복사본은 볼륨의 특정 시점 복사본을 제공합니다.  스냅샷 복사본을 만들고, 데이터를 새 볼륨으로 복원하고, 스냅샷 복사본을 삭제합니다.
@@ -65,6 +68,7 @@ summary: 시스템을 설정한 후에는 Azure NetApp Files 계정, 용량 풀,
 
 
 
+[[delete-volumes]]
 == 볼륨 삭제
 
 더 이상 필요하지 않은 볼륨을 삭제합니다.

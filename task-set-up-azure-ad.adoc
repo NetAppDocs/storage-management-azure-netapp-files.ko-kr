@@ -18,6 +18,8 @@ NetApp Console Azure NetApp Files 설정하고 관리하기 위한 권한이 필
 
 
 
+[[step-1-create-the-application]]
+[[create-AD-application]]
 == 1단계: 애플리케이션 만들기
 
 콘솔에서 역할 기반 액세스 제어에 사용할 수 있는 Microsoft Entra 애플리케이션과 서비스 주체를 만듭니다.
@@ -69,6 +71,7 @@ image:screenshot_anf_client_secret.gif["Microsoft Entra 서비스 주체에 대�
 
 
 
+[[step-2-assign-the-app-to-a-role]]
 == 2단계: 앱에 역할 할당
 
 서비스 주체를 Azure 구독에 바인딩하고 필요한 권한이 있는 사용자 지정 역할을 할당해야 합니다.
@@ -138,6 +141,7 @@ image:screenshot_anf_app_role.png["Azure Portal의 역할 할당 추가 양식�
 
 
 
+[[step-3-add-the-credentials-to-the-console]]
 == 3단계: 콘솔에 자격 증명 추가
 
 Azure NetApp Files 시스템을 만들 때 서비스 주체와 연결된 자격 증명을 선택하라는 메시지가 표시됩니다.  시스템을 생성하기 전에 이러한 자격 증명을 콘솔에 추가해야 합니다.

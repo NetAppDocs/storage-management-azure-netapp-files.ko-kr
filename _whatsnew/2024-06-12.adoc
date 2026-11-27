@@ -4,6 +4,7 @@
 
 
 
+[[new-permission-required]]
 === 새로운 허가가 필요합니다
 
 이제 BlueXP 에서 Azure NetApp Files 볼륨을 관리하려면 다음 권한이 필요합니다.

@@ -18,6 +18,7 @@ summary: 시스템을 설정한 후 Azure NetApp Files 계정, 용량 풀 및 �
 
 
 
+[[create-volumes]]
 == 볼륨 생성
 
 새 Azure NetApp Files 계정이나 기존 Azure NetApp Files 계정에서 NFS 또는 SMB 볼륨을 만들 수 있습니다.
@@ -72,6 +73,7 @@ image:screenshot-protocol-smb.png["SMB 볼륨을 설정하는 데 필요한 필�
 
 
 
+[[mount-volumes]]
 == 볼륨 마운트
 
 NetApp Console 에서 마운트 지침에 액세스하여 볼륨을 호스트에 마운트할 수 있습니다.
